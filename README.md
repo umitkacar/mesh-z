@@ -8,7 +8,7 @@
 <p align="center">
   <b>English</b> &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a> &nbsp;·&nbsp;
   <a href="#how-a-task-closes">How a task closes</a> &nbsp;·&nbsp;
-  <a href="#kovan-z-or-mesh-z">Kovan-Z or Mesh-Z?</a> &nbsp;·&nbsp;
+  <a href="#hive-z-or-mesh-z">Hive-Z or Mesh-Z?</a> &nbsp;·&nbsp;
   <a href="mailto:kacarumit.phd@gmail.com?subject=Mesh-Z">Write to us</a>
 </p>
 
@@ -45,15 +45,37 @@ An agent cannot close its own work. It hands in evidence, and another agent chec
 - **People decide.** Deleting files waits for a person's approval.
 - **In your pocket.** The app for iPhone and Android connects only to your company's own computer. It is not in the public app stores yet.
 
+<p align="center">
+  <img src="assets/team-en.png" width="48%" alt="A page of the catalogue: a sales report as an example. Task, work, evidence, review, decision, closing.">
+  <img src="assets/phone-en.png" width="48%" alt="A page of the catalogue: an illustrative chat on the phone. A drawing is sent, and the agent answers with a list of materials.">
+</p>
+<p align="center"><sub>Two pages of the catalogue. The report and the chat are examples.</sub></p>
+
+**Product catalogue**, eight pages: [English (PDF)](catalogue/Hive-Z-Mesh-Z-EN.pdf) · [Türkçe (PDF)](catalogue/Kovan-Z-Mesh-Z-TR.pdf)
+
+## How it is set up
+
+Mesh-Z is set up for each company, on request. There is nothing to download here.
+
+1. **We talk.** You name one piece of work that comes back again and again, and the person who decides in it.
+2. **A rule for your data.** What the agents read goes to Anthropic or OpenAI. Together we write down what they may work with, and what they are never given.
+3. **On a computer of yours.** Mesh-Z is installed on Ubuntu 24.04 or macOS. Claude Code, Codex or both work there with your company's own accounts.
+4. **The phones.** Each phone is paired with a QR code. Your administrator decides what a phone may do.
+5. **The first task.** It runs beside your present way of working, so that you can compare the two.
+
+**What you bring:** a computer that stays on, accounts for Claude Code, Codex or both, and one person who decides.
+
 ## Where it runs
 
 - **On your own computers.** Mesh-Z runs on Ubuntu 24.04 and macOS.
 - **With Claude Code and Codex.** Both are cloud services: what the agents read and write goes to Anthropic or OpenAI, under their terms and prices.
 - **Phone.** The app reaches your computer over an encrypted connection (TLS 1.3). We run no server for it and do not see your messages. [Privacy policy](https://umitkacar.github.io/mesh-z/gizlilik#en)
 
-## Kovan-Z or Mesh-Z?
+## Hive-Z or Mesh-Z?
 
-| | [Kovan-Z](https://github.com/umitkacar/kovan-z) | Mesh-Z |
+Hive-Z is our personal AI. In Turkish it is called Kovan-Z, and its repository carries that name.
+
+| | [Hive-Z](https://github.com/umitkacar/kovan-z) | Mesh-Z |
 |---|---|---|
 | **For** | one person | a company |
 | **Main question** | which agent needs me? | who did this, and who checked it? |

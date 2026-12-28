@@ -45,6 +45,26 @@ Ajan kendi işini kapatamaz. Kanıtını teslim eder, başka bir ajan kontrol ed
 - **Kararı insan verir.** Dosya silme, bir insan onaylayana kadar bekler.
 - **Cebinizde.** iPhone ve Android uygulaması yalnız şirketinizin kendi bilgisayarına bağlanır. Henüz herkese açık uygulama mağazalarında değil.
 
+<p align="center">
+  <img src="assets/team-tr.png" width="48%" alt="Katalogdan bir sayfa: örnek olarak bir satış raporu. Görev, işlem, kanıt, denetim, karar, kapanış.">
+  <img src="assets/phone-tr.png" width="48%" alt="Katalogdan bir sayfa: telefonda temsili bir sohbet. Bir çizim gönderilir, ajan malzeme listesiyle yanıtlar.">
+</p>
+<p align="center"><sub>Katalogdan iki sayfa. Rapor ve sohbet örnektir.</sub></p>
+
+**Ürün kataloğu**, sekiz sayfa: [Türkçe (PDF)](catalogue/Kovan-Z-Mesh-Z-TR.pdf) · [English (PDF)](catalogue/Hive-Z-Mesh-Z-EN.pdf)
+
+## Nasıl kurulur
+
+Mesh-Z her şirkete ayrı, talep üzerine kurulur. Buradan indirilecek bir şey yoktur.
+
+1. **Konuşuruz.** Sürekli tekrarlanan bir işinizi ve o işte kararı kimin verdiğini söylersiniz.
+2. **Verileriniz için bir kural.** Ajanların okuduğu bilgi Anthropic'e ya da OpenAI'a gider. Neyle çalışabileceklerini ve onlara neyin hiç verilmeyeceğini birlikte yazarız.
+3. **Sizin bir bilgisayarınızda.** Mesh-Z, Ubuntu 24.04 ya da macOS'a kurulur. Claude Code, Codex ya da ikisi orada şirketinizin kendi hesaplarıyla çalışır.
+4. **Telefonlar.** Her telefon bir QR koduyla eşleştirilir. Bir telefonun neler yapabileceğine yöneticiniz karar verir.
+5. **İlk iş.** Bugünkü yönteminizin yanında yürür; böylece ikisini karşılaştırırsınız.
+
+**Sizden gerekenler:** açık kalan bir bilgisayar, Claude Code, Codex ya da ikisi için hesaplar ve karar verecek bir kişi.
+
 ## Nerede çalışır
 
 - **Kendi bilgisayarlarınızda.** Mesh-Z, Ubuntu 24.04 ve macOS'ta çalışır.
