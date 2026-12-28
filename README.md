@@ -16,7 +16,7 @@
 
 Mesh-Z runs AI agents such as Claude Code and Codex as one team in your company. Each agent has a name and a job. People say what they need, agents do the work, and other agents check it before it counts as done.
 
-We have set up company AI at two companies, **CW** and **ROFA**.
+We have set up company AI at two companies.
 
 > This page describes Mesh-Z. The product is commercial and its code is private, so you will not find it here.
 
