@@ -16,7 +16,7 @@
 
 Mesh-Z, Claude Code ve Codex gibi yapay zekâ ajanlarını şirketinizde tek bir ekip olarak çalıştırır. Her ajanın bir adı ve bir görevi vardır. İnsanlar ne istediklerini söyler, ajanlar işi yapar, başka ajanlar da iş bitmiş sayılmadan önce onu denetler.
 
-Şirket yapay zekâsını iki şirkette kurduk: **CW** ve **ROFA**.
+Şirket yapay zekâsını iki şirkette kurduk.
 
 > Bu sayfa Mesh-Z'yi anlatır. Ürün ticaridir ve kodu kapalıdır, bu yüzden kodu burada bulamazsınız.
 
